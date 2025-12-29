@@ -1,0 +1,10 @@
+login 
+
+sudo mysql 
+
+CREATE USER (recommed)
+
+
+
+
+04. 
